@@ -1,7 +1,5 @@
-[![GitHub stats de @brunokobi](https://readme.brunokobi.tech/api/card?user=brunokobi&theme=anime)](https://github.com/brunokobi)
-
-![Minijogo de contribuições de @brunokobi](https://readme.brunokobi.tech/api/snake?user=brunokobi&theme=anime)
-
-[![Top notícias de IA](https://readme.brunokobi.tech/api/news?theme=anime)](https://brunokobi.tech/news)
-
-[![feito com Git README Studio BK](https://readme.brunokobi.tech/api/made-with?theme=anime)](https://readme.brunokobi.tech)
+<p align="center">
+  <a href="https://github.com/brunokobi"><img src="https://readme.brunokobi.tech/api/profile?user=brunokobi&amp;theme=anime&amp;news=5" alt="GitHub stats de @brunokobi" width="800" /></a>
+  <br />
+  <a href="https://readme.brunokobi.tech"><img src="https://readme.brunokobi.tech/api/made-with?theme=anime" alt="feito com Git README Studio BK" height="40" /></a>
+</p>
